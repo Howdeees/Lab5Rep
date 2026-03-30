@@ -1,1 +1,2 @@
 Hello World
+Изменения ветки new_branch
